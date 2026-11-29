@@ -182,11 +182,14 @@
 			"Consumes [2] [Iron]",
 			"[+20]% Strength <when attacking>",
 			"[-10]% Strength <when defending>",
-			"[+100]% Strength <vs [Shilder] units>"
+			"[+100]% Strength <vs [Shilder] units>",
+			"Can build [Remove Forest] improvements at a [-30]% rate",
+			"Can build [Remove Jungle] improvements at a [-30]% rate",
+			
 		],
 		"attackSound": "metalhit"
 		"civilopediaText": [
-			{"text": "도끼는 무겁고 강하다."}
+			{"text": "도끼는 무겁고 강하다. 또한 나무를 베는 데에도 쓸 수 있다."}
 		]
 	},
 	{
@@ -200,11 +203,38 @@
 		"uniques": [
 			"[+25]% Strength <when attacking>",
 			"[-10]% Strength <when defending>",
-			"[+100]% Strength <vs [Shilder] units>"
+			"[+100]% Strength <vs [Shilder] units>",
+			"Can build [Remove Forest] improvements on tiles",
+			"Can build [Remove Jungle] improvements on tiles"
 		],
 		"attackSound": "metalhit"
 		"civilopediaText": [
 			{"text": "이 도끼는 무겁고 더 강하다."}
+		]
+	},
+	{
+		"name": "공병 부대",
+		"unitType": "Naesu Sword",
+		"movement": 2,
+		"strength": 24,
+		"cost": 190,
+		"requiredTech": "Advanced Armor",
+		"obsoleteTech": "Metallurgy",
+		"uniques": [
+			"[+10]% Strength <when attacking>",
+			"[-5]% Strength <when defending>",
+			"[+100]% Strength <vs [Shilder] units>",
+			"Can build [Remove Forest] improvements on tiles",
+			"Can build [Remove Jungle] improvements on tiles",
+			"Can build [Remove Fallout] improvements on tiles",
+			"Can build [Remove Marsh] improvements on tiles",
+			"Can build [Repair] improvements on tiles",
+			"Can build [Road] improvements on tiles",
+			"Can build [Fort] improvements at a [-30]% rate"
+		],
+		"attackSound": "metalhit"
+		"civilopediaText": [
+			{"text": ""}
 		]
 	},
 	// 활류
